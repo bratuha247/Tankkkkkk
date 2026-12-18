@@ -1,0 +1,6 @@
+{
+  "name": "Tank Battle 2D",
+  "description": "Offline-first 2D tactical arcade tank battle game with 100 missions across 5 worlds, 10 upgradeable tanks, shop, achievements, daily rewards, and Google AdMob rewarded ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
